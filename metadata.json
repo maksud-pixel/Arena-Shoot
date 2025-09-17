@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Space Shooter",
+  "description": "A retro-style space shooting game built with React and Tailwind CSS. Control your ship, shoot down incoming alien targets, and aim for the high score in this fast-paced arcade game.",
+  "requestFramePermissions": []
+}
